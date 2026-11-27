@@ -1,4 +1,4 @@
-# Steal An Egg Script - Free Roblox Script Guide
+# Steal An Egg Script - Free Roblox Scripts Guide
 
 <div align="center">
 
